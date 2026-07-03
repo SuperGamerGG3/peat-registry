@@ -1,0 +1,17 @@
+{
+  "info_fetch": {
+    "name": "Internet Info Fetch",
+    "description": "Fetches information from the internet.",
+    "download": "None"
+  },
+    "ai": {
+      "name": "PEAT Ollama Integration",
+      "description": "Integration for Ollama AI capabilities",
+      "download": "None"
+    },
+  "cam": {
+    "name": "PEAT Camera Access"
+    "description": "Allows PEAT to access the camera for capturing images.",
+    "download": "None"
+  }
+}
